@@ -1,0 +1,2 @@
+[functions.vast-proxy]
+verify_jwt = false
